@@ -1,0 +1,14 @@
+ccxt
+yfinance
+pandas
+pandas_ta
+numpy
+scipy
+torch
+transformers
+beautifulsoup4
+requests
+newspaper3k
+streamlit
+plotly
+lxml_html_clean

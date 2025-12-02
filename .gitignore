@@ -1,0 +1,12 @@
+venv/
+env/
+
+__pycache__/
+*.pyc
+
+trade_history.csv
+portfolio_status.json
+
+*.log
+.DS_Store
+Thumbs.db
